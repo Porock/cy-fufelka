@@ -17,9 +17,6 @@ cypress/videos/
 .env.production.local
 .env.*
 
-# Git
-.gitattributes
-
 # IDE and editor files
 .vscode/
 .idea/
