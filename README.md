@@ -50,21 +50,21 @@ npm run cy:open
 🔧 Предлагаю улучшения frontend для тестирования:
 1. Добавить data-cy атрибуты для ключевых элементов:
 html
-<!-- Текущие элементы с data-cy -->
-<input data-cy="text">
-<input data-cy="password">
-<div data-cy="user-id">
+!-- Текущие элементы с data-cy --
+input data-cy="text"
+input data-cy="password"
+div data-cy="user-id"
 
-<!-- Рекомендуемые дополнительные атрибуты -->
-<img data-cy="user-avatar" alt="avatar">
-<button data-cy="login-button">Log in</button>
-<span data-cy="edit-photo-button">Edit photo</span>
-<input data-cy="avatar-upload" accept="image/*" type="file">
-<div data-cy="save-button">Save</div>
+!-- Рекомендуемые дополнительные атрибуты --
+img data-cy="user-avatar" alt="avatar"
+button data-cy="login-button"Log in
+span data-cy="edit-photo-button"Edit photo
+input data-cy="avatar-upload" accept="image/*" type="file"
+div data-cy="save-button"Save
 
 2. Улучшить семантику HTML:
 html
-<!-- Вместо div для кнопок -->
-<button data-cy="save-button">Save</button>
+!-- Вместо div для кнопок --
+button data-cy="save-button"Save
 
 На данном этапе не проходят 2 и 4 тесты, так как после перезагрузки мы возвращаемся к экрану логина
