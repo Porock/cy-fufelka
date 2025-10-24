@@ -1,0 +1,11 @@
+{
+  "name": "cy-fufelka",
+  "description": "ntcnjdjt pflfybt fufelka",
+  "scripts": {
+    "test:e2e": "cypress run",
+    "cy:open": "cypress open"
+  },
+  "devDependencies": {
+    "cypress": "latest"
+  }
+}
